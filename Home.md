@@ -3,11 +3,14 @@ Welcome to the jirtdan wiki!
 # TODO
 
 ## Features
-TBD
+### Basic
+* Input can be connected only output and vice-versa
+* Terminal controls (0,1 output, lightbulb control) needed for basic testing.
+* Send the signals through the controls.
 
 ## Infrastructure
 * Add automation tools (perhaps Grunt)
-* Decide about with static-analyze tools to be used (perhaps ESLint)
+* Decide about which static-analyze tools to be used (perhaps ESLint)
 
 ## Quality & Testing
 * Create unit tests
