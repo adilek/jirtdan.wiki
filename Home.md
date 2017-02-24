@@ -4,7 +4,6 @@ Welcome to the jirtdan wiki!
 
 ## Features
 ### Basic
-* Input can be connected only output and vice-versa
 * Terminal controls (0,1 output, lightbulb control) needed for basic testing.
 * Send the signals through the controls.
 
