@@ -11,6 +11,7 @@ Welcome to the jirtdan wiki!
 ## Infrastructure
 * Add automation tools (perhaps Grunt)
 * Decide about which static-analyze tools to be used (perhaps ESLint)
+* Boilerplate text
 
 ## Quality & Testing
 * Create unit tests
